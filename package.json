@@ -1,0 +1,13 @@
+{
+  "name": "rgr-tls-handshake",
+  "version": "1.0.0",
+  "description": "РГР: Імітація TLS/SSL рукостискання (базовий варіант) та захищена передача даних (Node.js)",
+  "main": "src/demo.js",
+  "scripts": {
+    "demo": "node src/demo.js",
+    "server": "node src/server.js",
+    "client": "node src/client.js"
+  },
+  "author": "Осадчук Владислав Володимирович (ІМ-31)",
+  "license": "MIT"
+}
