@@ -57,9 +57,6 @@ function connectTlsSimulationClient({ host = '127.0.0.1', port = 8443, onEvent }
                         state.serverPublicKeyPem = msg.publicKeyPem;
                         console.log(`[Клієнт | Крок 2] Отримано "${msg.greeting}" та відкритий RSA-ключ сервера`);
 
-                        // Крок 3: У базовому варіанті перевірку сертифіката в ЦС пропускаємо згідно з методичкою
-                        console.log('[Клієнт | Крок 3] Автентифікація сертифіката у ЦС: пропущено (базовий варіант РГР)');
-
                         // Крок 4: Генеруємо та шифруємо секрет premaster публічним ключем сервера
                         state.premasterSecret = generatePremasterSecret();
                         const encryptedPremaster = encryptPremaster(state.premasterSecret, state.serverPublicKeyPem);
